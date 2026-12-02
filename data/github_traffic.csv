@@ -215,6 +215,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-19,datf/SpectatorReplaySkip,0,0,1,1
 2026-11-23,datf/SpectatorReplaySkip,0,0,1,1
 2026-11-26,datf/SpectatorReplaySkip,0,0,1,1
+2026-12-01,datf/SpectatorReplaySkip,0,0,1,1
 2026-06-04,datf/StdGEN,0,0,1,1
 2026-06-09,datf/StdGEN,0,0,1,1
 2026-06-10,datf/StdGEN,0,0,2,2
@@ -258,6 +259,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-27,datf/WAFer,0,0,5,3
 2026-11-28,datf/WAFer,0,0,1,1
 2026-11-30,datf/WAFer,12,1,7,3
+2026-12-01,datf/WAFer,0,0,17,12
 2026-09-08,datf/adb-runner,33,1,26,10
 2026-09-09,datf/adb-runner,0,0,13,10
 2026-09-10,datf/adb-runner,5,2,0,0
@@ -328,6 +330,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-26,datf/adb-runner,4,3,3,2
 2026-11-27,datf/adb-runner,2,1,2,1
 2026-11-30,datf/adb-runner,0,0,5,3
+2026-12-01,datf/adb-runner,0,0,3,2
 2026-11-06,datf/app-crowdsec,10,1,52,11
 2026-11-07,datf/app-crowdsec,1,1,24,17
 2026-11-08,datf/app-crowdsec,0,0,18,3
@@ -349,6 +352,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/app-crowdsec,17,1,18,9
 2026-11-29,datf/app-crowdsec,0,0,2,1
 2026-11-30,datf/app-crowdsec,2,1,2,2
+2026-12-01,datf/app-crowdsec,3,1,3,2
 2026-08-10,datf/app-dante,0,0,129,26
 2026-08-11,datf/app-dante,0,0,27,11
 2026-08-12,datf/app-dante,0,0,2,2
@@ -442,6 +446,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/app-dante,1,1,1,1
 2026-11-29,datf/app-dante,0,0,1,1
 2026-11-30,datf/app-dante,0,0,4,3
+2026-12-01,datf/app-dante,19,2,43,5
 2026-08-14,datf/app-dante-to-wireguard,0,0,142,36
 2026-08-15,datf/app-dante-to-wireguard,0,0,2,1
 2026-08-16,datf/app-dante-to-wireguard,10,1,39,10
@@ -533,6 +538,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/app-dante-to-wireguard,0,0,1,1
 2026-11-29,datf/app-dante-to-wireguard,0,0,1,1
 2026-11-30,datf/app-dante-to-wireguard,0,0,3,2
+2026-12-01,datf/app-dante-to-wireguard,28,1,43,5
 2026-08-16,datf/app-plex,138,1,365,39
 2026-08-17,datf/app-plex,59,1,89,11
 2026-08-18,datf/app-plex,59,1,70,11
@@ -630,6 +636,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-08,datf/big-data-speed-test,1,1,0,0
 2026-11-09,datf/big-data-speed-test,1,1,0,0
 2026-11-18,datf/big-data-speed-test,0,0,1,1
+2026-12-01,datf/big-data-speed-test,1,1,0,0
 2026-11-09,datf/caddy-crowdsec-bouncer,129,1,47,7
 2026-11-10,datf/caddy-crowdsec-bouncer,8,1,82,37
 2026-11-11,datf/caddy-crowdsec-bouncer,1,1,34,19
@@ -652,6 +659,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/caddy-crowdsec-bouncer,1,1,26,10
 2026-11-29,datf/caddy-crowdsec-bouncer,0,0,1,1
 2026-11-30,datf/caddy-crowdsec-bouncer,2,1,5,4
+2026-12-01,datf/caddy-crowdsec-bouncer,1,1,5,3
 2026-06-04,datf/calc-llc,0,0,32,15
 2026-06-05,datf/calc-llc,0,0,62,24
 2026-06-06,datf/calc-llc,0,0,9,6
@@ -821,6 +829,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-27,datf/calc-llc,35,1,42,15
 2026-11-28,datf/calc-llc,0,0,10,7
 2026-11-30,datf/calc-llc,77,1,81,5
+2026-12-01,datf/calc-llc,0,0,22,11
 2026-06-07,datf/client-cert-manager,0,0,1,1
 2026-06-18,datf/client-cert-manager,0,0,1,1
 2026-06-19,datf/client-cert-manager,0,0,1,1
@@ -851,6 +860,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-02,datf/client-cert-manager,0,0,2,1
 2026-11-05,datf/client-cert-manager,0,0,1,1
 2026-11-24,datf/client-cert-manager,0,0,1,1
+2026-12-01,datf/client-cert-manager,0,0,1,1
 2026-06-14,datf/copier-runner,0,0,55,33
 2026-06-15,datf/copier-runner,0,0,3,3
 2026-06-16,datf/copier-runner,0,0,31,16
@@ -977,6 +987,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-27,datf/copier-runner,0,0,2,1
 2026-11-28,datf/copier-runner,0,0,1,1
 2026-11-30,datf/copier-runner,0,0,5,3
+2026-12-01,datf/copier-runner,4,1,18,11
 2026-06-04,datf/copier-svelte-test,0,0,55,30
 2026-06-05,datf/copier-svelte-test,0,0,53,33
 2026-06-06,datf/copier-svelte-test,0,0,3,3
@@ -1083,11 +1094,13 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/cotilla-bootstrap,1,1,101,21
 2026-11-29,datf/cotilla-bootstrap,0,0,22,2
 2026-11-30,datf/cotilla-bootstrap,1,1,34,5
+2026-12-01,datf/cotilla-bootstrap,7,1,40,7
 2026-11-26,datf/cotilla-protocol,58,1,55,24
 2026-11-27,datf/cotilla-protocol,13,1,27,11
 2026-11-28,datf/cotilla-protocol,393,1,382,45
 2026-11-29,datf/cotilla-protocol,72,1,135,26
 2026-11-30,datf/cotilla-protocol,85,1,157,40
+2026-12-01,datf/cotilla-protocol,44,1,137,22
 2026-10-31,datf/crowdsec-home-assistant-app,4,1,2,1
 2026-11-01,datf/crowdsec-home-assistant-app,2,1,1,1
 2026-11-02,datf/crowdsec-home-assistant-app,47,1,1,1
@@ -1272,6 +1285,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/datf,6,2,18,12
 2026-11-29,datf/datf,2,1,6,4
 2026-11-30,datf/datf,5,1,6,4
+2026-12-01,datf/datf,12,1,25,15
 2026-06-04,datf/dualnottouch,0,0,2,2
 2026-06-06,datf/dualnottouch,0,0,1,1
 2026-06-07,datf/dualnottouch,0,0,2,2
@@ -1477,6 +1491,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-26,datf/hassio-app-base-edge,0,0,1,1
 2026-11-28,datf/hassio-app-base-edge,0,0,1,1
 2026-11-30,datf/hassio-app-base-edge,6,1,31,3
+2026-12-01,datf/hassio-app-base-edge,13,2,90,7
 2026-07-24,datf/hassio-caddy-custom,0,0,67,31
 2026-07-25,datf/hassio-caddy-custom,0,0,61,14
 2026-07-26,datf/hassio-caddy-custom,0,0,23,9
@@ -1665,11 +1680,13 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/p2p-chat-native-client,58,1,54,13
 2026-11-29,datf/p2p-chat-native-client,201,1,143,16
 2026-11-30,datf/p2p-chat-native-client,37,1,137,36
+2026-12-01,datf/p2p-chat-native-client,9,1,64,11
 2026-11-26,datf/p2p-chat-web-client,52,1,50,29
 2026-11-27,datf/p2p-chat-web-client,1,1,48,22
 2026-11-28,datf/p2p-chat-web-client,5,1,113,37
 2026-11-29,datf/p2p-chat-web-client,4,1,40,14
 2026-11-30,datf/p2p-chat-web-client,11,1,45,6
+2026-12-01,datf/p2p-chat-web-client,9,1,65,19
 2026-06-04,datf/pat,0,0,1,1
 2026-06-06,datf/pat,0,0,1,1
 2026-06-07,datf/pat,0,0,1,1
@@ -1841,6 +1858,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/repository-beta,0,0,37,19
 2026-11-29,datf/repository-beta,0,0,13,7
 2026-11-30,datf/repository-beta,0,0,3,3
+2026-12-01,datf/repository-beta,0,0,15,9
 2026-07-29,datf/repository-edge,0,0,10,10
 2026-07-30,datf/repository-edge,0,0,62,43
 2026-07-31,datf/repository-edge,0,0,11,11
@@ -1955,6 +1973,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/repository-edge,0,0,23,12
 2026-11-29,datf/repository-edge,0,0,22,12
 2026-11-30,datf/repository-edge,0,0,1,1
+2026-12-01,datf/repository-edge,0,0,14,8
 2026-07-30,datf/repository-updater,0,0,10,5
 2026-08-02,datf/repository-updater,0,0,1,1
 2026-08-03,datf/repository-updater,0,0,1,1
@@ -2409,6 +2428,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/sveltekit-github-pages-config-dockerized,15,1,3,2
 2026-11-29,datf/sveltekit-github-pages-config-dockerized,0,0,3,2
 2026-11-30,datf/sveltekit-github-pages-config-dockerized,1,1,8,4
+2026-12-01,datf/sveltekit-github-pages-config-dockerized,0,0,5,4
 2026-06-04,datf/svgmarquee,0,0,4,3
 2026-06-06,datf/svgmarquee,0,0,1,1
 2026-06-07,datf/svgmarquee,3,3,1,1
@@ -2507,6 +2527,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/svgmarquee,4,1,0,0
 2026-11-29,datf/svgmarquee,0,0,1,1
 2026-11-30,datf/svgmarquee,0,0,1,1
+2026-12-01,datf/svgmarquee,3,1,2,2
 2026-07-09,datf/test-svg-animations-on-github,0,0,37,26
 2026-07-10,datf/test-svg-animations-on-github,8,4,37,22
 2026-07-11,datf/test-svg-animations-on-github,7,1,3,3
@@ -2619,6 +2640,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-26,datf/traffic-data,0,0,1,1
 2026-11-27,datf/traffic-data,0,0,1,1
 2026-11-29,datf/traffic-data,0,0,1,1
+2026-12-01,datf/traffic-data,0,0,5,3
 2026-06-04,datf/vim-annoyme,0,0,1,1
 2026-06-07,datf/vim-annoyme,0,0,1,1
 2026-06-10,datf/vim-annoyme,0,0,1,1
@@ -2722,3 +2744,4 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-28,datf/webos-discover,0,0,1,1
 2026-11-29,datf/webos-discover,0,0,1,1
 2026-11-30,datf/webos-discover,0,0,1,1
+2026-12-01,datf/webos-discover,0,0,4,3
