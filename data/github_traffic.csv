@@ -43,6 +43,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-16,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-11-18,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-12-04,datf/BakkesmodPluginTemplateV2,0,0,1,1
+2026-12-06,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-06-04,datf/ChatForMe,0,0,1,1
 2026-06-05,datf/ChatForMe,0,0,1,1
 2026-06-19,datf/ChatForMe,0,0,1,1
@@ -269,6 +270,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/WAFer,1,1,16,11
 2026-12-04,datf/WAFer,0,0,5,4
 2026-12-05,datf/WAFer,0,0,3,3
+2026-12-06,datf/WAFer,0,0,1,1
 2026-09-08,datf/adb-runner,33,1,26,10
 2026-09-09,datf/adb-runner,0,0,13,10
 2026-09-10,datf/adb-runner,5,2,0,0
@@ -344,6 +346,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/adb-runner,0,0,6,3
 2026-12-04,datf/adb-runner,32,1,24,11
 2026-12-05,datf/adb-runner,0,0,2,2
+2026-12-06,datf/adb-runner,33,4,26,14
 2026-11-06,datf/app-crowdsec,10,1,52,11
 2026-11-07,datf/app-crowdsec,1,1,24,17
 2026-11-08,datf/app-crowdsec,0,0,18,3
@@ -467,6 +470,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/app-dante,0,0,4,2
 2026-12-04,datf/app-dante,0,0,3,3
 2026-12-05,datf/app-dante,1,1,2,2
+2026-12-06,datf/app-dante,0,0,2,2
 2026-08-14,datf/app-dante-to-wireguard,0,0,142,36
 2026-08-15,datf/app-dante-to-wireguard,0,0,2,1
 2026-08-16,datf/app-dante-to-wireguard,10,1,39,10
@@ -563,6 +567,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/app-dante-to-wireguard,0,0,1,1
 2026-12-04,datf/app-dante-to-wireguard,0,0,5,5
 2026-12-05,datf/app-dante-to-wireguard,0,0,1,1
+2026-12-06,datf/app-dante-to-wireguard,0,0,1,1
 2026-08-16,datf/app-plex,138,1,365,39
 2026-08-17,datf/app-plex,59,1,89,11
 2026-08-18,datf/app-plex,59,1,70,11
@@ -692,6 +697,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/caddy-crowdsec-bouncer,0,0,4,3
 2026-12-04,datf/caddy-crowdsec-bouncer,0,0,3,2
 2026-12-05,datf/caddy-crowdsec-bouncer,0,0,1,1
+2026-12-06,datf/caddy-crowdsec-bouncer,0,0,1,1
 2026-06-04,datf/calc-llc,0,0,32,15
 2026-06-05,datf/calc-llc,0,0,62,24
 2026-06-06,datf/calc-llc,0,0,9,6
@@ -866,6 +872,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/calc-llc,0,0,7,4
 2026-12-04,datf/calc-llc,2,1,15,6
 2026-12-05,datf/calc-llc,0,0,11,7
+2026-12-06,datf/calc-llc,0,0,1,1
 2026-06-07,datf/client-cert-manager,0,0,1,1
 2026-06-18,datf/client-cert-manager,0,0,1,1
 2026-06-19,datf/client-cert-manager,0,0,1,1
@@ -897,6 +904,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-05,datf/client-cert-manager,0,0,1,1
 2026-11-24,datf/client-cert-manager,0,0,1,1
 2026-12-01,datf/client-cert-manager,0,0,1,1
+2026-12-06,datf/client-cert-manager,0,0,1,1
 2026-06-14,datf/copier-runner,0,0,55,33
 2026-06-15,datf/copier-runner,0,0,3,3
 2026-06-16,datf/copier-runner,0,0,31,16
@@ -1028,6 +1036,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/copier-runner,9,2,8,5
 2026-12-04,datf/copier-runner,1,1,6,5
 2026-12-05,datf/copier-runner,0,0,4,4
+2026-12-06,datf/copier-runner,52,4,14,6
 2026-06-04,datf/copier-svelte-test,0,0,55,30
 2026-06-05,datf/copier-svelte-test,0,0,53,33
 2026-06-06,datf/copier-svelte-test,0,0,3,3
@@ -1129,6 +1138,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-25,datf/copier-svelte-test,0,0,1,1
 2026-11-29,datf/copier-svelte-test,0,0,1,1
 2026-11-30,datf/copier-svelte-test,0,0,1,1
+2026-12-06,datf/copier-svelte-test,1,1,1,1
 2026-11-26,datf/cotilla-bootstrap,43,1,32,14
 2026-11-27,datf/cotilla-bootstrap,0,0,28,17
 2026-11-28,datf/cotilla-bootstrap,1,1,101,21
@@ -1139,6 +1149,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/cotilla-bootstrap,0,0,47,16
 2026-12-04,datf/cotilla-bootstrap,0,0,53,9
 2026-12-05,datf/cotilla-bootstrap,0,0,9,3
+2026-12-06,datf/cotilla-bootstrap,0,0,39,11
 2026-11-26,datf/cotilla-protocol,58,1,55,24
 2026-11-27,datf/cotilla-protocol,13,1,27,11
 2026-11-28,datf/cotilla-protocol,393,1,382,45
@@ -1149,6 +1160,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/cotilla-protocol,62,2,102,28
 2026-12-04,datf/cotilla-protocol,60,3,168,31
 2026-12-05,datf/cotilla-protocol,37,3,40,9
+2026-12-06,datf/cotilla-protocol,54,2,105,18
 2026-10-31,datf/crowdsec-home-assistant-app,4,1,2,1
 2026-11-01,datf/crowdsec-home-assistant-app,2,1,1,1
 2026-11-02,datf/crowdsec-home-assistant-app,47,1,1,1
@@ -1340,6 +1352,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/datf,6,1,7,5
 2026-12-04,datf/datf,4,1,19,12
 2026-12-05,datf/datf,13,1,24,15
+2026-12-06,datf/datf,12,1,16,10
 2026-06-04,datf/dualnottouch,0,0,2,2
 2026-06-06,datf/dualnottouch,0,0,1,1
 2026-06-07,datf/dualnottouch,0,0,2,2
@@ -1381,6 +1394,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-11,datf/dualnottouch,0,0,2,1
 2026-11-16,datf/dualnottouch,0,0,1,1
 2026-11-20,datf/dualnottouch,0,0,1,1
+2026-12-06,datf/dualnottouch,0,0,1,1
 2026-06-04,datf/gaeTestCode,0,0,1,1
 2026-06-14,datf/gaeTestCode,0,0,1,1
 2026-07-23,datf/gaeTestCode,0,0,1,1
@@ -1410,6 +1424,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-15,datf/gaeTestCode,4,3,0,0
 2026-11-17,datf/gaeTestCode,0,0,1,1
 2026-11-27,datf/gaeTestCode,0,0,1,1
+2026-12-06,datf/gaeTestCode,0,0,1,1
 2026-07-29,datf/hassio-addons,0,0,26,22
 2026-07-30,datf/hassio-addons,0,0,44,25
 2026-07-31,datf/hassio-addons,0,0,5,4
@@ -1555,6 +1570,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/hassio-app-base-edge,0,0,2,2
 2026-12-04,datf/hassio-app-base-edge,0,0,3,3
 2026-12-05,datf/hassio-app-base-edge,9,3,44,4
+2026-12-06,datf/hassio-app-base-edge,0,0,2,2
 2026-07-24,datf/hassio-caddy-custom,0,0,67,31
 2026-07-25,datf/hassio-caddy-custom,0,0,61,14
 2026-07-26,datf/hassio-caddy-custom,0,0,23,9
@@ -1676,6 +1692,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/hassio-caddy-custom,0,0,2,2
 2026-12-04,datf/hassio-caddy-custom,0,0,2,2
 2026-12-05,datf/hassio-caddy-custom,0,0,2,2
+2026-12-06,datf/hassio-caddy-custom,0,0,1,1
 2026-06-04,datf/inputattach,0,0,1,1
 2026-06-06,datf/inputattach,0,0,1,1
 2026-06-07,datf/inputattach,0,0,2,2
@@ -1724,6 +1741,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-20,datf/inputattach,0,0,1,1
 2026-11-25,datf/inputattach,0,0,1,1
 2026-11-26,datf/inputattach,0,0,1,1
+2026-12-06,datf/inputattach,0,0,1,1
 2026-06-01,datf/notion-py,0,0,1,1
 2026-06-18,datf/notion-py,0,0,1,1
 2026-06-29,datf/notion-py,0,0,1,1
@@ -1755,6 +1773,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/p2p-chat-native-client,30,2,43,4
 2026-12-04,datf/p2p-chat-native-client,9,2,71,7
 2026-12-05,datf/p2p-chat-native-client,197,10,160,40
+2026-12-06,datf/p2p-chat-native-client,27,1,127,33
 2026-11-26,datf/p2p-chat-web-client,52,1,50,29
 2026-11-27,datf/p2p-chat-web-client,1,1,48,22
 2026-11-28,datf/p2p-chat-web-client,5,1,113,37
@@ -1765,6 +1784,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/p2p-chat-web-client,0,0,30,9
 2026-12-04,datf/p2p-chat-web-client,1,1,60,13
 2026-12-05,datf/p2p-chat-web-client,1,1,9,4
+2026-12-06,datf/p2p-chat-web-client,2,1,42,14
 2026-06-04,datf/pat,0,0,1,1
 2026-06-06,datf/pat,0,0,1,1
 2026-06-07,datf/pat,0,0,1,1
@@ -2278,6 +2298,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-27,datf/svelte-GitHubPages-template,0,0,2,1
 2026-11-30,datf/svelte-GitHubPages-template,0,0,1,1
 2026-12-04,datf/svelte-GitHubPages-template,0,0,1,1
+2026-12-06,datf/svelte-GitHubPages-template,0,0,2,2
 2026-06-16,datf/svelte-agents-template,0,0,5,5
 2026-06-17,datf/svelte-agents-template,0,0,1,1
 2026-06-18,datf/svelte-agents-template,0,0,1,1
@@ -2321,6 +2342,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-23,datf/svelte-agents-template,0,0,1,1
 2026-11-25,datf/svelte-agents-template,0,0,1,1
 2026-11-29,datf/svelte-agents-template,0,0,1,1
+2026-12-06,datf/svelte-agents-template,0,0,1,1
 2026-06-04,datf/svelte-static-page,0,0,1,1
 2026-06-06,datf/svelte-static-page,0,0,1,1
 2026-06-07,datf/svelte-static-page,0,0,1,1
@@ -2365,6 +2387,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-25,datf/svelte-static-page,0,0,1,1
 2026-11-28,datf/svelte-static-page,0,0,1,1
 2026-12-05,datf/svelte-static-page,0,0,1,1
+2026-12-06,datf/svelte-static-page,0,0,1,1
 2026-06-04,datf/sveltekit-github-pages-config-dockerized,0,0,42,25
 2026-06-05,datf/sveltekit-github-pages-config-dockerized,0,0,3,3
 2026-06-06,datf/sveltekit-github-pages-config-dockerized,0,0,15,5
@@ -2522,6 +2545,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-03,datf/sveltekit-github-pages-config-dockerized,0,0,4,3
 2026-12-04,datf/sveltekit-github-pages-config-dockerized,0,0,6,4
 2026-12-05,datf/sveltekit-github-pages-config-dockerized,0,0,5,4
+2026-12-06,datf/sveltekit-github-pages-config-dockerized,0,0,3,2
 2026-06-04,datf/svgmarquee,0,0,4,3
 2026-06-06,datf/svgmarquee,0,0,1,1
 2026-06-07,datf/svgmarquee,3,3,1,1
@@ -2666,6 +2690,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-25,datf/test-svg-animations-on-github,0,0,1,1
 2026-11-27,datf/test-svg-animations-on-github,0,0,2,2
 2026-12-05,datf/test-svg-animations-on-github,0,0,2,2
+2026-12-06,datf/test-svg-animations-on-github,0,0,1,1
 2026-07-07,datf/traffic-data,0,0,3,3
 2026-07-10,datf/traffic-data,0,0,1,1
 2026-07-13,datf/traffic-data,0,0,1,1
@@ -2778,6 +2803,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-21,datf/vim-annoyme,3,1,0,0
 2026-11-27,datf/vim-annoyme,0,0,1,1
 2026-12-03,datf/vim-annoyme,0,0,1,1
+2026-12-06,datf/vim-annoyme,1,1,0,0
 2026-09-15,datf/webos-discover,21,1,24,10
 2026-09-16,datf/webos-discover,4,1,3,3
 2026-09-17,datf/webos-discover,5,1,1,1
