@@ -153,6 +153,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-09,datf/KingOfTheHill,0,0,2,2
 2026-12-13,datf/KingOfTheHill,0,0,2,2
 2026-12-14,datf/KingOfTheHill,0,0,1,1
+2026-12-17,datf/KingOfTheHill,0,0,1,1
 2026-07-13,datf/PHP-HTTP-Tarpit,0,0,1,1
 2026-07-15,datf/PHP-HTTP-Tarpit,0,0,1,1
 2026-07-17,datf/PHP-HTTP-Tarpit,0,0,1,1
@@ -247,6 +248,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-13,datf/SpectatorReplaySkip,0,0,2,2
 2026-12-14,datf/SpectatorReplaySkip,0,0,2,2
 2026-12-16,datf/SpectatorReplaySkip,0,0,1,1
+2026-12-17,datf/SpectatorReplaySkip,0,0,1,1
 2026-06-04,datf/StdGEN,0,0,1,1
 2026-06-09,datf/StdGEN,0,0,1,1
 2026-06-10,datf/StdGEN,0,0,2,2
@@ -261,6 +263,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-11-21,datf/StdGEN,0,0,1,1
 2026-11-25,datf/StdGEN,0,0,1,1
 2026-12-09,datf/StdGEN,0,0,1,1
+2026-12-17,datf/StdGEN,0,0,1,1
 2026-10-29,datf/WAFer,42,1,42,16
 2026-10-30,datf/WAFer,24,1,65,20
 2026-10-31,datf/WAFer,0,0,51,27
@@ -307,6 +310,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/WAFer,3,2,20,10
 2026-12-15,datf/WAFer,13,1,25,10
 2026-12-16,datf/WAFer,0,0,29,16
+2026-12-17,datf/WAFer,0,0,4,3
 2026-09-08,datf/adb-runner,33,1,26,10
 2026-09-09,datf/adb-runner,0,0,13,10
 2026-09-10,datf/adb-runner,5,2,0,0
@@ -391,6 +395,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-13,datf/adb-runner,0,0,2,1
 2026-12-14,datf/adb-runner,0,0,3,2
 2026-12-15,datf/adb-runner,0,0,4,3
+2026-12-16,datf/adb-runner,5,2,16,9
+2026-12-17,datf/adb-runner,0,0,10,7
 2026-12-11,datf/app-base,2,1,3,3
 2026-12-12,datf/app-base,0,0,15,10
 2026-12-13,datf/app-base,4,1,2,2
@@ -784,6 +790,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/caddy-crowdsec-bouncer,1,1,2,1
 2026-12-15,datf/caddy-crowdsec-bouncer,0,0,4,2
 2026-12-16,datf/caddy-crowdsec-bouncer,0,0,2,1
+2026-12-17,datf/caddy-crowdsec-bouncer,0,0,2,1
 2026-06-04,datf/calc-llc,0,0,32,15
 2026-06-05,datf/calc-llc,0,0,62,24
 2026-06-06,datf/calc-llc,0,0,9,6
@@ -968,6 +975,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/calc-llc,1,1,11,4
 2026-12-15,datf/calc-llc,3,1,15,8
 2026-12-16,datf/calc-llc,0,0,25,13
+2026-12-17,datf/calc-llc,0,0,13,6
 2026-06-07,datf/client-cert-manager,0,0,1,1
 2026-06-18,datf/client-cert-manager,0,0,1,1
 2026-06-19,datf/client-cert-manager,0,0,1,1
@@ -1145,6 +1153,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/copier-runner,0,0,2,1
 2026-12-15,datf/copier-runner,0,0,3,2
 2026-12-16,datf/copier-runner,12,1,8,5
+2026-12-17,datf/copier-runner,0,0,14,9
 2026-06-04,datf/copier-svelte-test,0,0,55,30
 2026-06-05,datf/copier-svelte-test,0,0,53,33
 2026-06-06,datf/copier-svelte-test,0,0,3,3
@@ -1271,6 +1280,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/cotilla-bootstrap,1,1,82,6
 2026-12-15,datf/cotilla-bootstrap,0,0,42,14
 2026-12-16,datf/cotilla-bootstrap,0,0,18,5
+2026-12-17,datf/cotilla-bootstrap,0,0,6,4
 2026-11-26,datf/cotilla-protocol,58,1,55,24
 2026-11-27,datf/cotilla-protocol,13,1,27,11
 2026-11-28,datf/cotilla-protocol,393,1,382,45
@@ -1292,6 +1302,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/cotilla-protocol,226,4,251,20
 2026-12-15,datf/cotilla-protocol,41,1,254,38
 2026-12-16,datf/cotilla-protocol,21,1,78,16
+2026-12-17,datf/cotilla-protocol,1,1,14,7
 2026-10-31,datf/crowdsec-home-assistant-app,4,1,2,1
 2026-11-01,datf/crowdsec-home-assistant-app,2,1,1,1
 2026-11-02,datf/crowdsec-home-assistant-app,47,1,1,1
@@ -1539,6 +1550,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-07,datf/dualnottouch,0,0,1,1
 2026-12-12,datf/dualnottouch,0,0,1,1
 2026-12-15,datf/dualnottouch,0,0,1,1
+2026-12-16,datf/fyne-evaui,50,1,25,15
+2026-12-17,datf/fyne-evaui,21,1,16,14
 2026-06-04,datf/gaeTestCode,0,0,1,1
 2026-06-14,datf/gaeTestCode,0,0,1,1
 2026-07-23,datf/gaeTestCode,0,0,1,1
@@ -1702,6 +1715,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/hassio-addons,0,0,2,2
 2026-12-15,datf/hassio-addons,0,0,1,1
 2026-12-16,datf/hassio-addons,0,0,3,3
+2026-12-17,datf/hassio-addons,0,0,2,2
 2026-11-02,datf/hassio-app-base-edge,96,1,96,12
 2026-11-03,datf/hassio-app-base-edge,35,1,56,10
 2026-11-04,datf/hassio-app-base-edge,1,1,27,17
@@ -1960,6 +1974,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-12,datf/p2p-chat-native-client,0,0,5,2
 2026-12-14,datf/p2p-chat-native-client,34,2,113,8
 2026-12-15,datf/p2p-chat-native-client,32,2,78,17
+2026-12-16,datf/p2p-chat-native-client,30,1,94,22
 2026-11-26,datf/p2p-chat-web-client,52,1,50,29
 2026-11-27,datf/p2p-chat-web-client,1,1,48,22
 2026-11-28,datf/p2p-chat-web-client,5,1,113,37
@@ -1980,6 +1995,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-13,datf/p2p-chat-web-client,1,1,3,2
 2026-12-14,datf/p2p-chat-web-client,4,1,103,20
 2026-12-15,datf/p2p-chat-web-client,23,1,68,21
+2026-12-16,datf/p2p-chat-web-client,7,1,34,13
+2026-12-17,datf/p2p-chat-web-client,23,1,23,11
 2026-06-04,datf/pat,0,0,1,1
 2026-06-06,datf/pat,0,0,1,1
 2026-06-07,datf/pat,0,0,1,1
@@ -2169,6 +2186,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-12,datf/repository-beta,0,0,1,1
 2026-12-14,datf/repository-beta,0,0,1,1
 2026-12-15,datf/repository-beta,0,0,2,2
+2026-12-16,datf/repository-beta,0,0,2,2
+2026-12-17,datf/repository-beta,0,0,1,1
 2026-07-29,datf/repository-edge,0,0,10,10
 2026-07-30,datf/repository-edge,0,0,62,43
 2026-07-31,datf/repository-edge,0,0,11,11
@@ -2298,6 +2317,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/repository-edge,0,0,1,1
 2026-12-15,datf/repository-edge,0,0,1,1
 2026-12-16,datf/repository-edge,0,0,2,2
+2026-12-17,datf/repository-edge,0,0,2,2
 2026-07-30,datf/repository-updater,0,0,10,5
 2026-08-02,datf/repository-updater,0,0,1,1
 2026-08-03,datf/repository-updater,0,0,1,1
@@ -2779,6 +2799,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/sveltekit-github-pages-config-dockerized,5,1,17,10
 2026-12-15,datf/sveltekit-github-pages-config-dockerized,0,0,32,19
 2026-12-16,datf/sveltekit-github-pages-config-dockerized,0,0,8,5
+2026-12-17,datf/sveltekit-github-pages-config-dockerized,0,0,3,2
 2026-06-04,datf/svgmarquee,0,0,4,3
 2026-06-06,datf/svgmarquee,0,0,1,1
 2026-06-07,datf/svgmarquee,3,3,1,1
@@ -2888,6 +2909,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/svgmarquee,0,0,2,1
 2026-12-15,datf/svgmarquee,0,0,3,2
 2026-12-16,datf/svgmarquee,0,0,2,1
+2026-12-17,datf/svgmarquee,0,0,4,2
 2026-07-09,datf/test-svg-animations-on-github,0,0,37,26
 2026-07-10,datf/test-svg-animations-on-github,8,4,37,22
 2026-07-11,datf/test-svg-animations-on-github,7,1,3,3
@@ -2936,6 +2958,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-09,datf/test-svg-animations-on-github,0,0,1,1
 2026-12-12,datf/test-svg-animations-on-github,0,0,1,1
 2026-12-15,datf/test-svg-animations-on-github,0,0,1,1
+2026-12-16,datf/test-svg-animations-on-github,0,0,1,1
 2026-07-07,datf/traffic-data,0,0,3,3
 2026-07-10,datf/traffic-data,0,0,1,1
 2026-07-13,datf/traffic-data,0,0,1,1
