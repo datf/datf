@@ -47,6 +47,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-06,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-12-08,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-12-14,datf/BakkesmodPluginTemplateV2,0,0,2,1
+2026-12-18,datf/BakkesmodPluginTemplateV2,0,0,1,1
 2026-06-04,datf/ChatForMe,0,0,1,1
 2026-06-05,datf/ChatForMe,0,0,1,1
 2026-06-19,datf/ChatForMe,0,0,1,1
@@ -249,6 +250,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/SpectatorReplaySkip,0,0,2,2
 2026-12-16,datf/SpectatorReplaySkip,0,0,1,1
 2026-12-17,datf/SpectatorReplaySkip,0,0,1,1
+2026-12-18,datf/SpectatorReplaySkip,0,0,2,2
 2026-06-04,datf/StdGEN,0,0,1,1
 2026-06-09,datf/StdGEN,0,0,1,1
 2026-06-10,datf/StdGEN,0,0,2,2
@@ -311,6 +313,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/WAFer,13,1,25,10
 2026-12-16,datf/WAFer,0,0,29,16
 2026-12-17,datf/WAFer,0,0,4,3
+2026-12-18,datf/WAFer,1,1,24,9
 2026-09-08,datf/adb-runner,33,1,26,10
 2026-09-09,datf/adb-runner,0,0,13,10
 2026-09-10,datf/adb-runner,5,2,0,0
@@ -397,11 +400,14 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/adb-runner,0,0,4,3
 2026-12-16,datf/adb-runner,5,2,16,9
 2026-12-17,datf/adb-runner,0,0,10,7
+2026-12-18,datf/adb-runner,1,1,12,8
 2026-12-11,datf/app-base,2,1,3,3
 2026-12-12,datf/app-base,0,0,15,10
 2026-12-13,datf/app-base,4,1,2,2
 2026-12-14,datf/app-base,1,1,1,1
 2026-12-16,datf/app-base,0,0,13,9
+2026-12-17,datf/app-base,0,0,11,2
+2026-12-18,datf/app-base,5,1,2,1
 2026-11-06,datf/app-crowdsec,10,1,52,11
 2026-11-07,datf/app-crowdsec,1,1,24,17
 2026-11-08,datf/app-crowdsec,0,0,18,3
@@ -436,6 +442,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/app-crowdsec,0,0,1,1
 2026-12-15,datf/app-crowdsec,0,0,1,1
 2026-12-16,datf/app-crowdsec,2,1,1,1
+2026-12-17,datf/app-crowdsec,0,0,1,1
+2026-12-18,datf/app-crowdsec,0,0,1,1
 2026-08-10,datf/app-dante,0,0,129,26
 2026-08-11,datf/app-dante,0,0,27,11
 2026-08-12,datf/app-dante,0,0,2,2
@@ -542,6 +550,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-13,datf/app-dante,3,3,0,0
 2026-12-14,datf/app-dante,0,0,1,1
 2026-12-16,datf/app-dante,0,0,1,1
+2026-12-18,datf/app-dante,32,2,59,6
 2026-08-14,datf/app-dante-to-wireguard,0,0,142,36
 2026-08-15,datf/app-dante-to-wireguard,0,0,2,1
 2026-08-16,datf/app-dante-to-wireguard,10,1,39,10
@@ -644,6 +653,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-11,datf/app-dante-to-wireguard,3,1,4,3
 2026-12-15,datf/app-dante-to-wireguard,0,0,1,1
 2026-12-16,datf/app-dante-to-wireguard,0,0,1,1
+2026-12-18,datf/app-dante-to-wireguard,64,2,70,9
 2026-08-16,datf/app-plex,138,1,365,39
 2026-08-17,datf/app-plex,59,1,89,11
 2026-08-18,datf/app-plex,59,1,70,11
@@ -731,6 +741,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-09,datf/app-plex,2,1,1,1
 2026-12-11,datf/app-plex,1,1,2,1
 2026-12-14,datf/app-plex,1,1,0,0
+2026-12-18,datf/app-plex,0,0,1,1
 2026-06-03,datf/big-data-speed-test,0,0,1,1
 2026-06-20,datf/big-data-speed-test,0,0,1,1
 2026-07-08,datf/big-data-speed-test,0,0,1,1
@@ -752,6 +763,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-01,datf/big-data-speed-test,1,1,0,0
 2026-12-10,datf/big-data-speed-test,0,0,1,1
 2026-12-11,datf/big-data-speed-test,0,0,1,1
+2026-12-18,datf/big-data-speed-test,2,1,0,0
 2026-11-09,datf/caddy-crowdsec-bouncer,129,1,47,7
 2026-11-10,datf/caddy-crowdsec-bouncer,8,1,82,37
 2026-11-11,datf/caddy-crowdsec-bouncer,1,1,34,19
@@ -791,6 +803,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/caddy-crowdsec-bouncer,0,0,4,2
 2026-12-16,datf/caddy-crowdsec-bouncer,0,0,2,1
 2026-12-17,datf/caddy-crowdsec-bouncer,0,0,2,1
+2026-12-18,datf/caddy-crowdsec-bouncer,0,0,3,2
 2026-06-04,datf/calc-llc,0,0,32,15
 2026-06-05,datf/calc-llc,0,0,62,24
 2026-06-06,datf/calc-llc,0,0,9,6
@@ -976,6 +989,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/calc-llc,3,1,15,8
 2026-12-16,datf/calc-llc,0,0,25,13
 2026-12-17,datf/calc-llc,0,0,13,6
+2026-12-18,datf/calc-llc,1,1,16,7
 2026-06-07,datf/client-cert-manager,0,0,1,1
 2026-06-18,datf/client-cert-manager,0,0,1,1
 2026-06-19,datf/client-cert-manager,0,0,1,1
@@ -1154,6 +1168,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/copier-runner,0,0,3,2
 2026-12-16,datf/copier-runner,12,1,8,5
 2026-12-17,datf/copier-runner,0,0,14,9
+2026-12-18,datf/copier-runner,0,0,21,12
 2026-06-04,datf/copier-svelte-test,0,0,55,30
 2026-06-05,datf/copier-svelte-test,0,0,53,33
 2026-06-06,datf/copier-svelte-test,0,0,3,3
@@ -1281,6 +1296,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/cotilla-bootstrap,0,0,42,14
 2026-12-16,datf/cotilla-bootstrap,0,0,18,5
 2026-12-17,datf/cotilla-bootstrap,0,0,6,4
+2026-12-18,datf/cotilla-bootstrap,1,1,8,5
 2026-11-26,datf/cotilla-protocol,58,1,55,24
 2026-11-27,datf/cotilla-protocol,13,1,27,11
 2026-11-28,datf/cotilla-protocol,393,1,382,45
@@ -1303,6 +1319,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/cotilla-protocol,41,1,254,38
 2026-12-16,datf/cotilla-protocol,21,1,78,16
 2026-12-17,datf/cotilla-protocol,1,1,14,7
+2026-12-18,datf/cotilla-protocol,6,1,4,2
 2026-10-31,datf/crowdsec-home-assistant-app,4,1,2,1
 2026-11-01,datf/crowdsec-home-assistant-app,2,1,1,1
 2026-11-02,datf/crowdsec-home-assistant-app,47,1,1,1
@@ -1505,6 +1522,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/datf,0,0,15,9
 2026-12-15,datf/datf,6,1,4,3
 2026-12-16,datf/datf,3,1,45,22
+2026-12-17,datf/datf,6,2,13,9
+2026-12-18,datf/datf,3,1,46,9
 2026-06-04,datf/dualnottouch,0,0,2,2
 2026-06-06,datf/dualnottouch,0,0,1,1
 2026-06-07,datf/dualnottouch,0,0,2,2
@@ -1552,6 +1571,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/dualnottouch,0,0,1,1
 2026-12-16,datf/fyne-evaui,50,1,25,15
 2026-12-17,datf/fyne-evaui,21,1,16,14
+2026-12-18,datf/fyne-evaui,8,1,11,5
 2026-06-04,datf/gaeTestCode,0,0,1,1
 2026-06-14,datf/gaeTestCode,0,0,1,1
 2026-07-23,datf/gaeTestCode,0,0,1,1
@@ -1716,6 +1736,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/hassio-addons,0,0,1,1
 2026-12-16,datf/hassio-addons,0,0,3,3
 2026-12-17,datf/hassio-addons,0,0,2,2
+2026-12-18,datf/hassio-addons,0,0,26,13
 2026-11-02,datf/hassio-app-base-edge,96,1,96,12
 2026-11-03,datf/hassio-app-base-edge,35,1,56,10
 2026-11-04,datf/hassio-app-base-edge,1,1,27,17
@@ -1749,6 +1770,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/hassio-app-base-edge,0,0,2,2
 2026-12-15,datf/hassio-app-base-edge,0,0,33,5
 2026-12-16,datf/hassio-app-base-edge,7,1,16,4
+2026-12-17,datf/hassio-app-base-edge,0,0,13,8
+2026-12-18,datf/hassio-app-base-edge,0,0,1,1
 2026-07-24,datf/hassio-caddy-custom,0,0,67,31
 2026-07-25,datf/hassio-caddy-custom,0,0,61,14
 2026-07-26,datf/hassio-caddy-custom,0,0,23,9
@@ -1880,6 +1903,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-13,datf/hassio-caddy-custom,0,0,2,2
 2026-12-14,datf/hassio-caddy-custom,0,0,1,1
 2026-12-16,datf/hassio-caddy-custom,0,0,1,1
+2026-12-18,datf/hassio-caddy-custom,56,1,71,7
 2026-06-04,datf/inputattach,0,0,1,1
 2026-06-06,datf/inputattach,0,0,1,1
 2026-06-07,datf/inputattach,0,0,2,2
@@ -1957,6 +1981,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-05,datf/notion-py,0,0,1,1
 2026-12-10,datf/notion-py,1,1,0,0
 2026-12-16,datf/notion-py,0,0,1,1
+2026-12-18,datf/notion-py,0,0,1,1
 2026-11-28,datf/p2p-chat-native-client,58,1,54,13
 2026-11-29,datf/p2p-chat-native-client,201,1,143,16
 2026-11-30,datf/p2p-chat-native-client,37,1,137,36
@@ -1975,6 +2000,8 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-14,datf/p2p-chat-native-client,34,2,113,8
 2026-12-15,datf/p2p-chat-native-client,32,2,78,17
 2026-12-16,datf/p2p-chat-native-client,30,1,94,22
+2026-12-17,datf/p2p-chat-native-client,0,0,8,4
+2026-12-18,datf/p2p-chat-native-client,1,1,5,2
 2026-11-26,datf/p2p-chat-web-client,52,1,50,29
 2026-11-27,datf/p2p-chat-web-client,1,1,48,22
 2026-11-28,datf/p2p-chat-web-client,5,1,113,37
@@ -1997,6 +2024,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/p2p-chat-web-client,23,1,68,21
 2026-12-16,datf/p2p-chat-web-client,7,1,34,13
 2026-12-17,datf/p2p-chat-web-client,23,1,23,11
+2026-12-18,datf/p2p-chat-web-client,2,1,12,7
 2026-06-04,datf/pat,0,0,1,1
 2026-06-06,datf/pat,0,0,1,1
 2026-06-07,datf/pat,0,0,1,1
@@ -2188,6 +2216,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/repository-beta,0,0,2,2
 2026-12-16,datf/repository-beta,0,0,2,2
 2026-12-17,datf/repository-beta,0,0,1,1
+2026-12-18,datf/repository-beta,0,0,25,14
 2026-07-29,datf/repository-edge,0,0,10,10
 2026-07-30,datf/repository-edge,0,0,62,43
 2026-07-31,datf/repository-edge,0,0,11,11
@@ -2318,6 +2347,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/repository-edge,0,0,1,1
 2026-12-16,datf/repository-edge,0,0,2,2
 2026-12-17,datf/repository-edge,0,0,2,2
+2026-12-18,datf/repository-edge,0,0,23,14
 2026-07-30,datf/repository-updater,0,0,10,5
 2026-08-02,datf/repository-updater,0,0,1,1
 2026-08-03,datf/repository-updater,0,0,1,1
@@ -2800,6 +2830,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/sveltekit-github-pages-config-dockerized,0,0,32,19
 2026-12-16,datf/sveltekit-github-pages-config-dockerized,0,0,8,5
 2026-12-17,datf/sveltekit-github-pages-config-dockerized,0,0,3,2
+2026-12-18,datf/sveltekit-github-pages-config-dockerized,0,0,4,3
 2026-06-04,datf/svgmarquee,0,0,4,3
 2026-06-06,datf/svgmarquee,0,0,1,1
 2026-06-07,datf/svgmarquee,3,3,1,1
@@ -2910,6 +2941,7 @@ date,repository,views_total,views_unique,clones_total,clones_unique
 2026-12-15,datf/svgmarquee,0,0,3,2
 2026-12-16,datf/svgmarquee,0,0,2,1
 2026-12-17,datf/svgmarquee,0,0,4,2
+2026-12-18,datf/svgmarquee,0,0,3,2
 2026-07-09,datf/test-svg-animations-on-github,0,0,37,26
 2026-07-10,datf/test-svg-animations-on-github,8,4,37,22
 2026-07-11,datf/test-svg-animations-on-github,7,1,3,3
